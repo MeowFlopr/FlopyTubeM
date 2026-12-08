@@ -1,0 +1,25 @@
+[package]
+name = "flopy-android"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+flopy-core = { path = "../flopy-core" }
+flopy-whisper = { path = "../flopy-whisper", optional = true }
+tokio.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+jni = "0.22"
+
+[features]
+ai-lyrics = ["dep:flopy-whisper"]
+
+[target.'cfg(target_os = "android")'.dependencies]
+rustls-platform-verifier = "0.7"
+android_logger = "0.15"
+log = "0.4"

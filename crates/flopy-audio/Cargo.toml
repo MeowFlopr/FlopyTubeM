@@ -1,0 +1,19 @@
+[package]
+name = "flopy-audio"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+flopy-core = { path = "../flopy-core" }
+tokio.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+dirs.workspace = true
+symphonia = { version = "0.6", features = ["aac", "isomp4", "mkv", "ogg", "pcm", "vorbis", "flac", "mp3", "wav", "opt-simd"] }
+symphonia-core = "0.6"
+symphonia-opus = "0.1.3"
+rodio = { version = "0.23", default-features = false, features = ["playback"] }
+cpal = "0.18"
+souvlaki = "0.9"

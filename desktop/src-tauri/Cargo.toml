@@ -1,0 +1,29 @@
+[package]
+name = "flopytubem-desktop"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+flopy-core = { path = "../../crates/flopy-core" }
+flopy-audio = { path = "../../crates/flopy-audio" }
+flopy-whisper = { path = "../../crates/flopy-whisper", optional = true }
+tauri = { version = "2", features = ["tray-icon", "image-png", "image-ico"] }
+tauri-plugin-single-instance = "2"
+raw-window-handle = "0.6"
+rfd = "0.15"
+dirs.workspace = true
+tokio.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+url.workspace = true
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+ai-lyrics = ["dep:flopy-whisper"]

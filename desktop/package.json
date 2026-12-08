@@ -1,0 +1,26 @@
+{
+  "name": "flopytubem-desktop",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 1420 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json"
+  },
+  "dependencies": {
+    "@material/material-color-utilities": "^0.3.0",
+    "@tauri-apps/api": "^2.5.0",
+    "bgutils-js": "^4.0.3"
+  },
+  "devDependencies": {
+    "@iconify-json/material-symbols": "^1.2.102",
+    "@sveltejs/vite-plugin-svelte": "^5.0.3",
+    "@tsconfig/svelte": "^5.0.4",
+    "svelte": "^5.19.0",
+    "svelte-check": "^4.1.5",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}
